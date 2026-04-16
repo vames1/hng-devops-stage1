@@ -1,0 +1,15 @@
+{
+  "name": "hng-devops-stage1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Victor Oluwaseyi Akindiose",
+  "license": "ISC",
+  "description": "HNG DevOps Stage 1 - Personal API",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

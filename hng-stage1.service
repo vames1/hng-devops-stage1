@@ -1,0 +1,18 @@
+[Unit]
+Description=HNG DevOps Stage 1 API
+After=network.target
+
+[Service]
+Type=simple
+User=ec2-user
+WorkingDirectory=/home/ec2-user/hng-devops-stage1
+ExecStart=/usr/bin/node index.js
+Restart=on-failure
+RestartSec=5
+Environment=PORT=3000
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=hng-stage1
+
+[Install]
+WantedBy=multi-user.target
